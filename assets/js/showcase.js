@@ -15,6 +15,7 @@ var game_data = [
         "itch_link": "https://gamebuilders-studio.itch.io/",
         "credits": ["0"],
         "credits_links": {"0":null},
+        "credits_title": {"0":undefined},
 
         "card_toggle": false,
     },
@@ -31,6 +32,119 @@ var game_data = [
         "entries": [
             {"name":"Game", "img":"./assets/img/minibus.jpeg", "link":"", "embed_id":-1, "hidden":false},
         ],
+        "card_toggle": false,
+    },
+    //Fa26
+    {
+        "enabled": true,
+        "is_jam_actually": false,
+        "game_name": "Trash to Cash",
+        "made_in_year": "Fa26",
+        "main_img_src": "./assets/img/Fall_2026/stickers/rich_creature.png",
+        "side_img_src": "./assets/img/Fall_2026/stickers/rich_creature.png",
+        "overview": "It's a city revitalization game!",
+        "itch_works": false,
+        "itch_link": "https://gamebuilders-studio.itch.io/",
+        "credits": ["0"],
+        "credits_links": {"0":null},
+        "credits_title": {"0":undefined},
+
+        "card_toggle": false,
+    },
+    {
+        "enabled": true,
+        "is_jam_actually": false,
+        "game_name": "Wings of the Tempest",
+        "made_in_year": "Fa26",
+        "main_img_src": "./assets/img/Fall_2026/stickers/forest_scene.png",
+        "side_img_src": "./assets/img/Fall_2026/stickers/pirate_crab.png",
+        "overview": "Wings of the Tempest is a 3D simulation game where you guide a flock of birds to reach their tropical home. Along the way, you must scavenge for food, survive predators, and outrun the looming storm.",
+        "itch_works": true,
+        "itch_link": "https://corrugatedbread.itch.io/wings-of-the-tempest",
+        "credits": ["Matthew Xu", "Caden Eichholz", "Jaxon Jett", "Yahir Langumas", "Chris T-R", "Brandon Czapla", "Joshua Jeong", "Daniel Limosnero", "Dylan O'Brien", "Quinn Do", "Dane", "Julia Shen"],
+        "credits_links": {"0":null},
+        "credits_title": {"Matthew Xu": "Project Lead + 3D Art + Game Design", "Caden Eichholz": "Programming", "Jaxon Jett": "Programming, 3D Art", "Yahir Langumas": "Programming", "Chris T-R": "Programming", "Brandon Czapla": "Programming, Game Design", "Joshua Jeong": "Programming, 2D Art, Sound Design", "Daniel Limosnero": "Programming", "Dylan O'Brien": "Sound Design", "Quinn Do": "3D Art", "Dane": "Game Design, 2D Art", "Julia Shen": "Programming"},
+
+        "card_toggle": false,
+    },
+    {
+        "enabled": true,
+        "is_jam_actually": false,
+        "game_name": "Lurphy's Maw",
+        "made_in_year": "Fa26",
+        "main_img_src": "./assets/img/Fall_2026/lurphin_it.png",
+        "side_img_src": "./assets/img/Fall_2026/stickers/mawesome.png",
+        "overview": "Lurphy's Maw is a game where you are stuck inside a huge beast, and must fight enemies, buy upgrades, and escape!",
+        "itch_works": true,
+        "itch_link": "https://orangepainting.itch.io/lurphys-maw",
+        "credits": ["Krish Konda", "Leo Jiang", "Xiaofei Jin", "Revan Ji", "Amy Liu", "Marie Farrington", "Alan Urbano", "Noah Sykes", "Jim Ma", "Aiden Wang"],
+        "credits_links": {"Krish Konda": "https://orangepainting.itch.io/", "Leo Jiang": "https://hi987.itch.io/", "Revan Ji": "https://revanjrf.itch.io/", "Noah Sykes": "https://ha0n0ah.itch.io/", "Aiden Wang": "https://aidenman1207.itch.io/"},
+        "credits_title": {"Krish Konda":"Project Lead + Programming + Game Design", "Leo Jiang":"Project Lead + Programmer + Designer", "Xiaofei Jin":"Project Lead + Art + Music", "Revan Ji":"Art", "Amy Liu":"Art", "Marie Farrington":"Art + Music", "Alan Urbano":"SFX/Music", "Noah Sykes":"music", "Jim Ma":"Music", "Aiden Wang":"Programming"},
+
+        "card_toggle": false,
+    },
+    {
+        "enabled": true,
+        "is_jam_actually": false,
+        "game_name": "Dungeon Brawlers: War for Wishes",
+        "made_in_year": ["Fa26", "Sp27?"],
+        "main_img_src": "./assets/img/Fall_2026/stickers/engaurde.png",
+        "side_img_src": "./assets/img/Fall_2026/stickers/engaurde.png",
+        "overview": "It's a fight-fight game!",
+        "itch_works": false,
+        "itch_link": "https://gamebuilders-studio.itch.io/",
+        "credits": ["0"],
+        "credits_links": {"0":null},
+        "credits_title": {"0":undefined},
+
+        "card_toggle": false,
+    },
+    {
+        "enabled": true,
+        "is_jam_actually": false,
+        "game_name": "[Redacted]",
+        "made_in_year": "Fa26",
+        "main_img_src": "./assets/img/Fall_2026/stickers/redacted0.png",
+        "side_img_src": "./assets/img/Fall_2026/stickers/redacted1.png",
+        "overview": "It's an amnesia sluething game!",
+        "itch_works": false,
+        "itch_link": "https://gamebuilders-studio.itch.io/",
+        "credits": ["0"],
+        "credits_links": {"0":null},
+        "credits_title": {"0":undefined},
+
+        "card_toggle": false,
+    },
+    {
+        "enabled": true,
+        "is_jam_actually": false,
+        "game_name": "Cubic Cycler",
+        "made_in_year": "Fa26",
+        "main_img_src": "./assets/img/Fall_2026/cubic.png",
+        "side_img_src": "./assets/img/Fall_2026/stickers/cubert.jpg",
+        "overview": "Cubic Cycler is a 2D puzzle platformer where you must wrap around the screen to break generators, toggle pedestals, and collect Klein bottles and tesseracts. You control Cubert, who is trapped in an abandoned laboratory and wants to escape.",
+        "itch_works": true,
+        "itch_link": "https://randomtuba.itch.io/cubic-cycler",
+        "credits": ["randomtuba", "Nebby", "Aroaxer", "zachmuffin123", "tldoggie", "yiran", "ThePokemonkey123", "mwzngd", "spinningtrain", "Enixma", "freesound.org (for some sfx)"],
+        "credits_links": {"randomtuba":"https://randomtuba.itch.io/", "Nebby":"https://nebbinz.itch.io/"},
+        "credits_title": {"randomtuba":"Project Lead, Programmer, Artist, Sound Designer, Level Designer", "Nebby":"Programmer, Artist", "Aroaxer":"Programmer, Artist", "zachmuffin123":"Programmer, Sound Designer, Level Designer", "tldoggie":"Programmer, Level Designer", "yiran":"Programmer, Sound Designer, Level Designer", "ThePokemonkey123":"Programmer", "mwzngd":"Artist", "spinningtrain":"Sound Designer", "Enixma":"Sound Designer", "freesound.org (for some sfx)":"(for some sfx)"},
+
+        "card_toggle": false,
+    },
+    {
+        "enabled": true,
+        "is_jam_actually": false,
+        "game_name": "Web of Lies",
+        "made_in_year": "Fa26",
+        "main_img_src": "./assets/img/Fall_2026/stickers/stickerweb2.png",
+        "side_img_src": "./assets/img/Fall_2026/stickers/stickerweb.png",
+        "overview": "Web of Lies is a 2D murder mystery game where you must find the killer of John B. Tell as the famous detective web. Meet a large cast or strange and unique character, and search for evidence!",
+        "itch_works": false,
+        "itch_link": "https://gamebuilders-studio.itch.io/",
+        "credits": ["Tal Ilivey", "Splattercup", "Fonsy", "Chill-Papaya101", "ThEwizard", "Joules", "Perseus123"],
+        "credits_links": {"0":null},
+        "credits_title": {"0":undefined},
+
         "card_toggle": false,
     },
     //Jam Fa26
@@ -88,6 +202,7 @@ var game_data = [
         "itch_link": "https://basilgoose.itch.io/sneckle-snarp",
         "credits": ["Isaac Ling", "Krish Konda", "Daniel Klonecki", "David Dai", "Abdullah Alsalman", "Leo Jiang", "Tom Kim", "Xiaofei Jin", "Azriel Vazquez", "Ethan Terry", "Chi Jay Xu", "Alfonso Gutierrez", "Alan Urbano", "Kyle li", "Zewen Ji", "Carter Mitchell"],
         "credits_links": {"Isaac Ling":"https://basilgoose.itch.io/", "Krish Konda":"https://orangepainting.itch.io/", "Abdullah Alsalman":"https://nebbinz.itch.io/"},
+        "credits_title": {"0":undefined},
         "card_toggle": false,
     },
     {
@@ -101,6 +216,7 @@ var game_data = [
         "itch_link": "https://iamcheeze.itch.io/mindlock-museum",
         "credits": ["Rayan (iamcheeze)", "Aavya", "Ani", "Jade", "Alie", "Maple", "Max", "Keagan", "Hazel", "Mia", "Aster", "Sophie", "Sooah", "Alfonso", "Xinyu", "Aasiya", "Kyle", "Sarah"],
         "credits_links": {"Rayan (iamcheeze)":"http://iamcheeze.itch.io/", "Aavya":"https://github.com/ambrosia13"},
+        "credits_title": {"0":undefined},
         "card_toggle": false,
     },
     {
@@ -114,6 +230,7 @@ var game_data = [
         "itch_link": "https://charliedreemur.itch.io/zombie-farm",
         "credits": ["Weijia (Charlie) Zhang", "Evan", "Zach", "Thomas", "Eddie", "Alie", "Santiago", "William Zhang", "Ethan Ting"],
         "credits_links": {"Weijia (Charlie) Zhang":"https://charliedreemur.itch.io/"},
+        "credits_title": {"0":undefined},
         "card_toggle": false,
     },
     {
@@ -127,6 +244,7 @@ var game_data = [
         "itch_link": "https://hydrauto.itch.io/matemei",
         "credits": ["Hydrauto", "Bjorn Lindsey", "MNathanM", "cosmiclatte33", "iinumae", "filamented", "ashandjojo", "BLK Piccolo"],
         "credits_links": {"Hydrauto":"https://hydrauto.itch.io/", "Bjorn Lindsey":"https://bjorn-lindsey.itch.io/", "MNathanM":"https://mnathanm.itch.io/", "cosmiclatte33":"https://cosmiclatte33.itch.io/", "iinumae":"https://iinumae.itch.io/", "filamented":"https://filamented.itch.io/", "ashandjojo":"https://ashandjojo.itch.io/", "BLK Piccolo":"https://blk-piccolo.itch.io/"},
+        "credits_title": {"0":undefined},
         "card_toggle": false,
     },
     //Fa25
@@ -141,6 +259,7 @@ var game_data = [
         "itch_link": "https://iamcheeze.itch.io/assassins",
         "credits": ["Rayan (iamcheeze)", "Danny", "Maple", "Ani", "Aavya", "Anna", "Xinyu", "Azriel", "Alfonso", "Thomas"],
         "credits_links": {"Rayan (iamcheeze)":"http://iamcheeze.itch.io/", "Anna":"https://hydrauto.itch.io/", "Aavya":"https://github.com/ambrosia13"},
+        "credits_title": {"0":undefined},
         "card_toggle": false,
     },
     {
@@ -154,6 +273,7 @@ var game_data = [
         "itch_link": "https://orangepainting.itch.io/flarp",
         "credits": ["Krish Konda", "Rishi Garhyan", "Abdullah Alsalman", "Nathan McElroy", "Shravya Shankar", "Isaac Ling", "Eddie Ouyang", "Ethan Terry", "Alan Urbano"],
         "credits_links": {"Krish Konda":"https://orangepainting.itch.io/", "Abdullah Alsalman":"https://nebbinz.itch.io/", "Isaac Ling":"https://basilgoose.itch.io/"},
+        "credits_title": {"0":undefined},
         "card_toggle": false,
     },
     //Jam Fa25
@@ -190,6 +310,7 @@ var game_data = [
         "itch_link": "https://suareal.itch.io/psyched-out",
         "credits": ["David Dai", "Kyle Li", "Quinten Schafer", "Prathik Srinvivasan", "Chi Jay", "Isaac Ling", "Seidy Joanne Montufar", "Emmett Quan", "Jamison Maloney", "Daniel Zajac", "Peter Canalia"],
         "credits_links": {"Isaac Ling":"https://basilgoose.itch.io/"},
+        "credits_title": {"0":undefined},
         "card_toggle": false,
     },
     //Fa24
@@ -204,6 +325,7 @@ var game_data = [
         "itch_link": "https://gamebuilders-studio.itch.io/chronal-dissonance",
         "credits": ["Jamison Maloney", "Kyle Li", "Quinten Schafer", "Everett Wang", "Daniel Zajac", "Isaac Ling", "Gage Hofmann", "Matthew McCarthy", "Ethan Wang", "Gloria Xiao"],
         "credits_links": {"Isaac Ling":"https://basilgoose.itch.io/"},
+        "credits_title": {"0":undefined},
         "card_toggle": false,
     },
     {
@@ -217,6 +339,7 @@ var game_data = [
         "itch_link": "",
         "credits": [],
         "credits_links": {"0":null},
+        "credits_title": {"0":undefined},
         "card_toggle": false,
     },
     {
@@ -230,6 +353,7 @@ var game_data = [
         "itch_link": "",
         "credits": [],
         "credits_links": {"0":null},
+        "credits_title": {"0":undefined},
         "card_toggle": false,
     },
     {
@@ -243,6 +367,7 @@ var game_data = [
         "itch_link": "",
         "credits": [],
         "credits_links": {"0":null},
+        "credits_title": {"0":undefined},
         "card_toggle": false,
     },
     {
@@ -256,6 +381,7 @@ var game_data = [
         "itch_link": "",
         "credits": [],
         "credits_links": {"0":null},
+        "credits_title": {"0":undefined},
         "card_toggle": false,
     },
     //Sp24
@@ -270,6 +396,7 @@ var game_data = [
         "itch_link": "",
         "credits": [],
         "credits_links": {"0":null},
+        "credits_title": {"0":undefined},
         "card_toggle": false,
     },
     //Fa23
@@ -284,6 +411,7 @@ var game_data = [
         "itch_link": "https://gamebuilders-studio.itch.io/adriadnes-blessing",
         "credits": ["Revan Ji", "Xiao", "Roger Wang", "Rocky Daehler", "Aashish Subramanian", "Jamison Maloney", "Grant Duncan", "Matthew McCarthy", "Lilly He", "Victor Lu", "Casey Rodgers", "Lea Huang-Yanez" , "Ruoheng Yang", "Iris Shang", "Ethan Ran", "Aubree Gray", "Prathik Srinivasan", "Charlie Zhang", "Max Yang", "Jacky Park", "Gloria Xiao"],
         "credits_links": {"Charlie Zhang":"https://charliedreemur.itch.io/"},
+        "credits_title": {"0":undefined},
         "card_toggle": false,
     },
     //Sp23
@@ -298,6 +426,7 @@ var game_data = [
         "itch_link": "https://gamebuilders-studio.itch.io/beetle-bistro",
         "credits": ["Andy Song", "Lilly He", "Matthew McCarthy", "Soo Min \"Jacky\" Park", "Revan Ji", "Casey Rodgers", "Hyejun Jeong", "Victor Lu", "David Zhu", "Vicky Wang", "Joey Delulio", "Roger Wang", "Jamison Maloney", "Walter \"Rocky\" Daehler", "Ethan Ran", "Weijia \"Charlie\" Zhang", "Aashish Subramanian", "Edwin Ing", "Yiteng \"Richard\" Hu", "Dan Cermak"],
         "credits_links": {"Weijia \"Charlie\" Zhang":"https://charliedreemur.itch.io/"},
+        "credits_title": {"0":undefined},
         "card_toggle": false,
     },
     //Fa22
@@ -312,6 +441,7 @@ var game_data = [
         "itch_link": "https://gamebuilders-studio.itch.io/sugar-n-slice",
         "credits": ["Andy Song", "Lilly He", "Victor Lu", "Matthew McCarthy", "Revan Ji", "Casey Rodgers", "Aidi \"Edrian\" Hu", "Zongheng Huang", "Aashish Subramanian", "Elijah Mock", "Soo-Min \"Jacky\" Park", "Nehal Tangudu", "Weijia \"Charlie\" Zhang", "Dan Cermak", "Cameron Brown"],
         "credits_links": {"Weijia \"Charlie\" Zhang":"https://charliedreemur.itch.io/"},
+        "credits_title": {"0":undefined},
         "card_toggle": false,
     },
 ];
@@ -452,9 +582,12 @@ function state_card(img_elem = document.getElementById('0'), data_id = 0) {
         for (let i=0; i<data.credits.length; i++) {
             let name = data.credits[i];
             let link = data.credits_links[name];
-            if (link) { credits_html += "<a href='"+link+"' target='_blank'>"}
+            let title = data.credits_title[name];
+            if (link) { credits_html += "<a href='"+link+"' target='_blank' title='"+title+"'>"; }
+            else { credits_html += "<span title='"+title+"'>"; }
             credits_html += name;
-            if (link) { credits_html += "</a>"}
+            if (link) { credits_html += "</a>"; }
+            else { credits_html += "</span>"; }
             if (i+1<data.credits.length) { credits_html += ", "; }
         }
 

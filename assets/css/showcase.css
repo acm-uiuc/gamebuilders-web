@@ -96,6 +96,7 @@ img { image-rendering: pixelated; }
 .side_game_inner {
     color: white;
     padding: 20px;
+    z-index: 2;
 }
 .jam_side {
     overflow-x: scroll;
